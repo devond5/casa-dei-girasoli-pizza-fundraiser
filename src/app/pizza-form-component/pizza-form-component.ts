@@ -36,9 +36,9 @@ export class PizzaFormComponent implements OnInit {
   ];
 
   pizzaDates: PizzaDateOption[] = [
-    { date: '2026-11-04', display: 'Wed, Nov 4, 2026', selected: false, slices: 1 },
-    { date: '2026-11-11', display: 'Wed, Nov 11, 2026 (Veterans Day)', selected: false, slices: 1 },
-    { date: '2026-11-18', display: 'Wed, Nov 18, 2026', selected: false, slices: 1 },
+    { date: '2026-12-02', display: 'Wed, Dec 2, 2026', selected: false, slices: 1 },
+    { date: '2026-12-09', display: 'Wed, Dec 9, 2026', selected: false, slices: 1 },
+    { date: '2026-12-16', display: 'Wed, Dec 16, 2026', selected: false, slices: 1 },
   ];
 
   constructor(
